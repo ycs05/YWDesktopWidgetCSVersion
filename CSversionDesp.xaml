@@ -11,7 +11,7 @@
     <WindowChrome.WindowChrome>
         <WindowChrome
             ResizeBorderThickness="6"
-            CaptionHeight="40"
+            CaptionHeight="24"
             CornerRadius="8"
             GlassFrameThickness="0"/>
     </WindowChrome.WindowChrome>
