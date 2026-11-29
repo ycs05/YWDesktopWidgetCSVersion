@@ -1,0 +1,67 @@
+﻿<Window x:Class="YW_Desktop_Widget.CSversionDesp"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        xmlns:local="clr-namespace:YW_Desktop_Widget"
+        mc:Ignorable="d"
+        Title="YW Desktop Widget C# Version 说明" Height="450" Width="800" WindowStyle="None" Background="{x:Null}" AllowsTransparency="True">
+    <WindowChrome.WindowChrome>
+        <WindowChrome
+            ResizeBorderThickness="6"
+            CaptionHeight="40"
+            CornerRadius="8"
+            GlassFrameThickness="0"/>
+    </WindowChrome.WindowChrome>
+    <Grid>
+
+        <Label Content="欢迎使用新版本 YW Desktop Widget！" HorizontalAlignment="Center" FontWeight="Bold" FontSize="24" VerticalAlignment="Top" Margin="0,32,0,0"/>
+        <Label Content="我们使用 C# 重写了此程序，这让我们写代码变得更加简单。" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,80,0,0">
+            <Label.Effect>
+                <DropShadowEffect BlurRadius="5" ShadowDepth="5" Opacity="1"/>
+            </Label.Effect>
+        </Label>
+        <GroupBox Header="快速设置" Margin="10,100,10,20">
+            <GroupBox.Effect>
+                <DropShadowEffect/>
+            </GroupBox.Effect>
+            <Button Content="应用" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,12,12" Background="#FFDDDDDD"/>
+        </GroupBox>
+        <Rectangle Stroke="Black" Panel.ZIndex="-1" Opacity="0.8" Margin="32,32,32,32">
+            <Rectangle.Effect>
+                <BlurEffect RenderingBias="Quality" Radius="100" KernelType="Gaussian"/>
+            </Rectangle.Effect>
+            <Rectangle.Fill>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="#FFFFB1B1"/>
+                    <GradientStop Color="#FFA8FF6F" Offset="0.166666666666667"/>
+                    <GradientStop Color="#FE7BEDC1" Offset="0.333333333333333"/>
+                    <GradientStop Color="#FE91BEE1" Offset="0.5"/>
+                    <GradientStop Color="#FEC39BFF" Offset="0.833333333333333"/>
+                    <GradientStop Color="#FEFF4CF3" Offset="1"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle Height="24" Stroke="Black" VerticalAlignment="Top" MouseDown="TitleMouseDown">
+            <Rectangle.Effect>
+                <BlurEffect RenderingBias="Quality" Radius="24"/>
+            </Rectangle.Effect>
+            <Rectangle.Fill>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="#7FFF8585"/>
+                    <GradientStop Color="#7FFCCFFF" Offset="1"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Label Content="YW Desktop Widget C# 版本介绍" HorizontalAlignment="Left" VerticalAlignment="Top" FontWeight="Bold" Background="{x:Null}">
+            <Label.Effect>
+                <DropShadowEffect BlurRadius="2"/>
+            </Label.Effect>
+        </Label>
+        <wv2:WebView2 x:Name="ghpage" Margin="512,128,32,64" Source="https://github.com/ycs05/YWDesktopWidget" ZoomFactor="0.5" CoreWebView2InitializationCompleted="ghpageset"/>
+        <Label Content="↑ 在这里下载旧版本程序！" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,64,32" Background="#7FFFFFFF"/>
+
+    </Grid>
+</Window>
