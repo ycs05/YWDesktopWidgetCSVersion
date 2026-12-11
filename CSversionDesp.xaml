@@ -23,7 +23,7 @@
                 <DropShadowEffect BlurRadius="5" ShadowDepth="5" Opacity="1"/>
             </Label.Effect>
         </Label>
-        <GroupBox Header="快速设置" Margin="10,100,10,20">
+        <GroupBox Header="快速设置" Margin="10,100,10,20" Foreground="#FFF3C6C6">
             <GroupBox.Effect>
                 <DropShadowEffect/>
             </GroupBox.Effect>

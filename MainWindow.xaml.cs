@@ -25,6 +25,21 @@ namespace YW_Desktop_Widget
         {
             var desp = new CSversionDesp();
             desp.Show();
+            AboutNewVersion.Visibility = Visibility.Collapsed;
+        }
+
+        private void TitleMouseDown(object sender, MouseButtonEventArgs e)
+        {
+            if (e.LeftButton == MouseButtonState.Pressed)
+            {
+                this.DragMove();
+            }
+        }
+
+        private void AddBIWCalendar1(object sender, RoutedEventArgs e)
+        {
+            var newBIWCalendar1 = new BIWCalendar1();
+            newBIWCalendar1.Show();
         }
     }
 }
